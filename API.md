@@ -9,3 +9,10 @@
   - `ack`: GET 이후 직후 1번. SSE 연결이 정상적으로 연결됨을 의미.
   - `done`: 작업이 정상적으로 완료됨. LLM Response 전달.
   - `error`: 작업 실패.
+
+
+### Auth
+#### `GET /oauth2/authroization/{provider}`
+#### `POST /auth/refresh`
+#### `POST /auth/logout`
+#### `GET /me`
