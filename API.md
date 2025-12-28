@@ -1,3 +1,4 @@
+## Recommendation
 #### `POST /api/v1/recommendations`
 - 추천을 요청한다.
 - 응답으로 jobId를 받는다.
@@ -11,7 +12,7 @@
   - `error`: 작업 실패.
 
 
-### Auth
+## Auth
 #### `GET /oauth2/authroization/{provider}`
 #### `POST /auth/refresh`
 #### `POST /auth/logout`
