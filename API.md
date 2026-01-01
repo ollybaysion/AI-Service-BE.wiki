@@ -16,4 +16,6 @@
 #### `GET /oauth2/authroization/{provider}`
 #### `POST /auth/refresh`
 #### `POST /auth/logout`
-#### `GET /me`
+#### `GET /api/me`
+- 현재 로그인한 사용자 정보를 반환
+
